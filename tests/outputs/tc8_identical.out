@@ -1,0 +1,14 @@
+==============================================================
+   DSA III - CASE STUDY 104 : INVERSION ANALYSIS FOR RANKINGS
+   Data Structure : Fenwick Tree (Binary Indexed Tree)
+   Student        : Ragini Singh  (150096724023)
+==============================================================
+
+Enter number of ranking entries (n >= 0): 
+Enter 4 ranking values (space or Enter separated).
+Negative numbers, zero and duplicates are all allowed.
+  value 1 of 4 :   value 2 of 4 :   value 3 of 4 :   value 4 of 4 : 
+Input ranking array : [4, 4, 4, 4]
+--------------------------------------------------------------
+Total number of inversions = 0
+--------------------------------------------------------------

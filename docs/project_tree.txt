@@ -1,0 +1,27 @@
+DSA3_FinalExam/
+  docs/
+    Inversion_Analysis_for_Rankings_CaseStudy104.docx
+    Inversion_Analysis_for_Rankings_CaseStudy104.pdf
+    benchmark.csv
+  screenshots/
+    21 figures (fig01 .. fig21)
+  src/
+    FenwickTree.java
+    Main.java
+  tests/
+    bench/
+      Bench.java
+    inputs/
+      11 test-input files (tc1 .. tc11)
+    outputs/
+      12 captured console transcripts (.out)
+    crosscheck.py
+    run_tests.sh
+  tools/
+    content.py
+    make_figures.py
+    make_report.py
+    renderers.py
+  README.md
+
+  bin/  compiled classes: Main.class, FenwickTree.class

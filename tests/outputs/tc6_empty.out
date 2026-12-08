@@ -1,0 +1,14 @@
+==============================================================
+   DSA III - CASE STUDY 104 : INVERSION ANALYSIS FOR RANKINGS
+   Data Structure : Fenwick Tree (Binary Indexed Tree)
+   Student        : Ragini Singh  (150096724023)
+==============================================================
+
+Enter number of ranking entries (n >= 0): 
+Empty array accepted (n = 0).
+
+Input ranking array : []
+Inversion count     : 0
+
+Total number of inversions = 0
+(An empty ranking has no pairs, so it has no inversions.)

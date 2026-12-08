@@ -1,0 +1,23 @@
+{
+  "fig01_project_structure.png": "Project folder structure of DSA3_FinalExam",
+  "fig02_source_Main_part1.png": "Java source code of Main.java (lines 1-55)",
+  "fig03_source_Main_part2.png": "Java source code of Main.java (lines 56-110)",
+  "fig04_source_Main_part3.png": "Java source code of Main.java (lines 111-165)",
+  "fig05_source_Main_part4.png": "Java source code of Main.java (lines 166-220)",
+  "fig06_source_Main_part5.png": "Java source code of Main.java (lines 221-251)",
+  "fig07_source_FenwickTree_part1.png": "Java source code of FenwickTree.java (lines 1-45)",
+  "fig08_source_FenwickTree_part2.png": "Java source code of FenwickTree.java (lines 46-90)",
+  "fig09_source_FenwickTree_part3.png": "Java source code of FenwickTree.java (lines 91-126)",
+  "fig10_compile_and_run.png": "Successful compilation and execution of the program",
+  "fig11_tc1_normal.png": "Console output for Test Case 1 - normal unsorted array [5, 3, 2, 4, 1]",
+  "fig12_tc2_sorted.png": "Console output for Test Case 2 - already sorted array [1, 2, 3, 4, 5]",
+  "fig13_tc3_reverse.png": "Console output for Test Case 3 - reverse sorted array [5, 4, 3, 2, 1]",
+  "fig14_tc4_duplicates.png": "Console output for Test Case 4 - duplicate elements [2, 2, 1, 1]",
+  "fig15_tc5_single.png": "Console output for Test Case 5 - boundary case with one element [7]",
+  "fig16_tc7_negative.png": "Console output for negative values [-3, -1, -2, 0, -5]",
+  "fig17_tc6_empty.png": "Console output for the empty array (n = 0)",
+  "fig18_dryrun_trace.png": "Instrumented dry-run trace for the ranking [5, 3, 2, 4, 1]",
+  "fig19_large_input.png": "Execution on 200000 random rankings (result exceeds the int range)",
+  "fig20_fenwick_structure.png": "Internal structure of a Fenwick Tree for n = 8, showing the array range covered by each cell",
+  "fig21_flowchart.png": "Flowchart of the Fenwick Tree inversion-counting algorithm"
+}
